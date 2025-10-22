@@ -1,5 +1,6 @@
 import allure
-from cfg.urls import Urls
+from cfg.config_urls import Urls
+from cfg.data_main_page import MainPageData
 from pages.main_page import MainPage
 
 
@@ -33,7 +34,7 @@ class TestMainPage:
             pages.click_on_ingredient()
         with allure.step("Получение текста из попапа"):
             actually_text = pages.check_show_window_with_details()
-            assert actually_text == "Детали ингредиента"
+            assert actually_text == MainPageData.INGREDIENT_DETAILS_TITLE
 
     @allure.title("Проверка закрытия попапа с деталями ингредиента")
     def test_close_ingredient_details_window(self, driver_do):

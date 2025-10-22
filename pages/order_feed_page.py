@@ -4,7 +4,7 @@ from selenium.common.exceptions import TimeoutException
 from selenium.webdriver.support.wait import WebDriverWait
 from pages.base_page import BasePage
 from locs.locators import LoginPageLocators, MainPageLocators, OrderFeedLocators
-from cfg.urls import Urls
+from cfg.config_urls import Urls
 
 
 class OrderFeedPage(BasePage):

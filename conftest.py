@@ -1,6 +1,6 @@
 import pytest
 from selenium import webdriver
-from cfg.urls import Urls
+from cfg.config_urls import Urls
 from pages.order_feed_page import OrderFeedPage
 from cfg.data_user import UserData
 
